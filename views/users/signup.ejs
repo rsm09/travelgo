@@ -1,0 +1,28 @@
+<% layout("/layouts/boilerplate.ejs") %>
+<body>
+    <div class="row">
+        <div class="col-6 offset-3">
+            <br>
+    <h3>Signup on TravelGo</h3>
+    
+    <form method="post" action="/signup" novalidate class="needs-validation">
+        <div class="mb-3">
+            <label for="username" class="form-label">Username</label>
+            <input id="username" name="username" type="text" class="form-control" placeholder="enter username" required>
+            <div class="valid-feedback">Looks good!</div>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input id="email" name="email" type="email" class="form-control" placeholder="enter email" required>
+            <div class="valid-feedback">Looks good!</div>
+        </div>
+        <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input id="password" name="password" type="password" class="form-control" placeholder="enter password" required>
+            <div class="valid-feedback">Looks good!</div>
+        </div>
+        <button class="btn btn-success mb-3">Signup</button>
+    </form>
+    </div>
+    </div>
+</body>
